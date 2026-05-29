@@ -1,4 +1,4 @@
-streamlimport os
+import os
 import chromadb
 from chromadb.utils import embedding_functions
 from groq import Groq
